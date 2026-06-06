@@ -10,13 +10,17 @@ from streamlit_folium import folium_static
 
 # ----- Fuentes de datos -----
 
-# URL del archivo de datos. El archivo original está en: 
-# https://covid.ourworldindata.org/data/owid-covid-data.csv
-URL_DATOS_COVID = 'datos/owid-covid-data.zip'
+# Los datos se cargan desde el repositorio del curso en GitHub (URL "raw"),
+# para que la aplicación funcione igual en cualquier sistema operativo, sin
+# depender de los archivos extraídos localmente.
 
-# URL del archivo de países. El archivo original está en:
+# Datos de COVID-19. El archivo original está en:
+# https://covid.ourworldindata.org/data/owid-covid-data.csv
+URL_DATOS_COVID = 'https://raw.githubusercontent.com/tpb708-programacionsig/2026-i-app-covid/main/datos/owid-covid-data.zip'
+
+# Datos de países. El archivo original está en:
 # https://www.naturalearthdata.com/http//www.naturalearthdata.com/download/10m/cultural/ne_10m_admin_0_sovereignty.zip
-URL_DATOS_PAISES = 'datos/paises.gpkg'
+URL_DATOS_PAISES = 'https://raw.githubusercontent.com/tpb708-programacionsig/2026-i-app-covid/main/datos/paises.gpkg'
 
 # Fecha máxima a considerar en los datos de COVID-19
 FECHA_MAXIMA_DATOS_COVID = '2024-08-04'
